@@ -1,8 +1,8 @@
 {
-  "version": "1.261208.1522",
-  "url": "https://dom1konty-byte.github.io/game-updates/paint/1.261208.1522.zip",
-  "checksum": "4f04594f7ec38ecff78b9a39c6cf6e7df209624e9995747b508c0f72f0557bed",
+  "version": "1.261209.0802",
+  "url": "https://dom1konty-byte.github.io/game-updates/paint/1.261209.0802.zip",
+  "checksum": "fd4788d9da52f59a77156c272e85b93c8f894b1ceb6b64ed62b2f89219f3357b",
   "minNative": 1,
-  "notes": "Первое обновление по воздуху",
-  "date": "2026-12-08T15:22:15.091Z"
+  "notes": "Исправления после проверки: меньше нагрев и расход батареи, убрана служебная строка под полем",
+  "date": "2026-12-09T08:03:00.038Z"
 }
