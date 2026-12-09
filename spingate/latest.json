@@ -1,8 +1,8 @@
 {
-  "version": "1.11.1",
-  "url": "https://dom1konty-byte.github.io/game-updates/spingate/1.11.1.zip",
-  "checksum": "8de6addef29391698fbedb70d7421f41dec7fde3faa1218e1031542c6792de27",
+  "version": "1.11.2",
+  "url": "https://dom1konty-byte.github.io/game-updates/spingate/1.11.2.zip",
+  "checksum": "92710976541fa84c16f5029736f5270c337526d755e092b917b22d7bdd99b70f",
   "minNative": 1,
-  "notes": "1.11.1 — проверка обновления по воздуху",
-  "date": "2026-12-08"
+  "notes": "1.11.2 — меньше нагрев и расход батареи, правки по полной проверке",
+  "date": "2026-12-09"
 }
